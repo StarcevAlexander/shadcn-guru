@@ -1,6 +1,6 @@
 [package]
 name = "shadcn-guru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "shadcn/ui-style component variant engine for Rust - cva-style variant maps with compound variants and defaults, a cn() class merger (conflict resolution like tailwind-merge), CSS-variable themes (light/dark, radius, colors) and slot composition. Zero dependencies."
 license = "MIT OR Apache-2.0"
